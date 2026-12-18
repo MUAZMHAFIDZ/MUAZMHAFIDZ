@@ -129,7 +129,7 @@ I'm a backend developer with a passion for building intelligent, secure, and sca
 [![Email](https://img.shields.io/badge/-Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:muazmhafidz@gmail.com)
 [![Portfolio](https://img.shields.io/badge/-Portfolio-24292E?style=flat&logo=github&logoColor=white)](https://github.com/MUAZMHAFIDZ)
 
-[![🌐 Portfolio](https://img.shields.io/badge/-Visit%20My%20Website-000000?style=flat&logo=firefox&logoColor=white)](https://www.muazmhafidz.my.id)
+[![🌐 Portfolio](https://img.shields.io/badge/-Visit%20My%20Website-000000?style=flat&logo=firefox&logoColor=white)](https://www.muazmhafidz.com)
 
 ---
 
